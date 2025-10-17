@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtualenv
+venv/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+
+# Generated outputs
+artifacts/

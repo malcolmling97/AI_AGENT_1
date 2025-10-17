@@ -1,0 +1,4 @@
+Title: Site Reliability Engineer - Cloud Infrastructure
+Company: TechNova
+
+We are looking for an SRE with hands-on experience in AWS, Kubernetes (EKS), Terraform, and observability tools such as Prometheus or Grafana. Responsibilities include building CI/CD pipelines (GitLab or Jenkins), improving reliability metrics (SLIs/SLOs), and automating operations using Python. Experience with zero-downtime deployments and incident response is preferred.
